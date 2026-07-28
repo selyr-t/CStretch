@@ -1,0 +1,7 @@
+# Audio Files
+*.wav
+*.aiff
+*.mp3
+
+#Project Files
+*.idea
